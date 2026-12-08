@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-01T03:50:49+00:00",
+  "revisado": "2026-12-08T02:58:20+00:00",
   "ok": false,
   "mensaje": "Se mantienen los datos anteriores. Error: No se pudo consultar el portal:\nhttps://datosabiertos.gob.ec: 403 Client Error: Forbidden for url: https://datosabiertos.gob.ec/api/3/action/package_show?id=homicidios-intencionales\nhttps://www.datosabiertos.gob.ec: 403 Client Error: Forbidden for url: https://www.datosabiertos.gob.ec/api/3/action/package_show?id=homicidios-intencionales\nhttps://datosabiertos.presidencia.gob.ec: HTTPSConnectionPool(host='datosabiertos.presidencia.gob.ec', port=443): Max retries exceeded with url: /api/3/action/package_show?id=homicidios-intencionales (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'datosabiertos.presidencia.gob.ec'. (_ssl.c:1011)\")))"
 }
